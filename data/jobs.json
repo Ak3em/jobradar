@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-13T04:06:24.461791+00:00",
+ "generated_at": "2026-12-14T03:31:41.229515+00:00",
  "min_score": 3.0,
  "health": {
   "Stripe": {
-   "fetched": 732,
+   "fetched": 730,
    "kept": 0,
-   "dropped_not_us": 265,
+   "dropped_not_us": 264,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Robinhood": {
-   "fetched": 188,
+   "fetched": 181,
    "kept": 0,
    "dropped_not_us": 11,
    "dropped_no_sponsor": 0,
@@ -31,21 +31,21 @@
    "error": null
   },
   "Airbnb": {
-   "fetched": 179,
+   "fetched": 178,
    "kept": 0,
    "dropped_not_us": 22,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Databricks": {
-   "fetched": 802,
+   "fetched": 803,
    "kept": 1,
-   "dropped_not_us": 193,
+   "dropped_not_us": 192,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Anthropic": {
-   "fetched": 718,
+   "fetched": 719,
    "kept": 0,
    "dropped_not_us": 100,
    "dropped_no_sponsor": 0,
@@ -66,16 +66,16 @@
    "error": null
   },
   "Notion": {
-   "fetched": 172,
+   "fetched": 171,
    "kept": 0,
-   "dropped_not_us": 63,
+   "dropped_not_us": 62,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "SimplifyJobs New Grad list": {
-   "fetched": 413,
-   "kept": 242,
-   "dropped_not_us": 76,
+   "fetched": 412,
+   "kept": 243,
+   "dropped_not_us": 75,
    "dropped_no_sponsor": 0,
    "error": null
   },
@@ -129,7 +129,7 @@
    "error": null
   },
   "Chime": {
-   "fetched": 74,
+   "fetched": 75,
    "kept": 0,
    "dropped_not_us": 0,
    "dropped_no_sponsor": 0,
@@ -143,9 +143,9 @@
    "error": null
   },
   "Block": {
-   "fetched": 187,
+   "fetched": 186,
    "kept": 0,
-   "dropped_not_us": 30,
+   "dropped_not_us": 29,
    "dropped_no_sponsor": 0,
    "error": null
   },
@@ -157,35 +157,35 @@
    "error": null
   },
   "MongoDB": {
-   "fetched": 450,
+   "fetched": 448,
    "kept": 0,
    "dropped_not_us": 111,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Cloudflare": {
-   "fetched": 551,
+   "fetched": 553,
    "kept": 0,
-   "dropped_not_us": 188,
+   "dropped_not_us": 189,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Asana": {
-   "fetched": 116,
+   "fetched": 118,
    "kept": 0,
-   "dropped_not_us": 21,
+   "dropped_not_us": 22,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Gusto": {
-   "fetched": 85,
+   "fetched": 84,
    "kept": 0,
    "dropped_not_us": 0,
    "dropped_no_sponsor": 0,
    "error": null
   },
   "Brex": {
-   "fetched": 285,
+   "fetched": 288,
    "kept": 0,
    "dropped_not_us": 23,
    "dropped_no_sponsor": 0,
@@ -208,7 +208,7 @@
   "OpenAI": {
    "fetched": 904,
    "kept": 0,
-   "dropped_not_us": 107,
+   "dropped_not_us": 108,
    "dropped_no_sponsor": 0,
    "error": null
   },
@@ -260,9 +260,9 @@
    "error": null
   },
   "Capital One": {
-   "fetched": 25,
+   "fetched": 24,
    "kept": 0,
-   "dropped_not_us": 1,
+   "dropped_not_us": 0,
    "dropped_no_sponsor": 0,
    "error": null
   },
@@ -301,7 +301,7 @@
  },
  "scoring": {
   "scorer": "groq",
-  "scored": 1,
+  "scored": 2,
   "errors": 0,
   "last_error": null,
   "note": null
@@ -341,7 +341,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -384,7 +384,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -398,7 +398,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -441,7 +441,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -455,7 +455,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -498,7 +498,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -512,7 +512,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -554,7 +554,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -568,7 +568,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -611,7 +611,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -625,7 +625,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -668,7 +668,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -682,7 +682,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -725,7 +725,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -739,7 +739,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -782,7 +782,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -796,7 +796,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -839,7 +839,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -853,7 +853,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -896,7 +896,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -910,7 +910,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -955,7 +955,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -969,7 +969,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "2027",
    "sponsorship": {
     "status": "unclear",
@@ -1010,7 +1010,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1024,7 +1024,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1067,7 +1067,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1081,7 +1081,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1124,7 +1124,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1138,7 +1138,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1181,7 +1181,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1195,7 +1195,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1238,7 +1238,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1252,7 +1252,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1295,7 +1295,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1309,7 +1309,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1358,7 +1358,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1372,7 +1372,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1415,7 +1415,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1429,7 +1429,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1470,7 +1470,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1484,7 +1484,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1527,7 +1527,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1541,7 +1541,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1584,7 +1584,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1598,7 +1598,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1641,7 +1641,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1655,7 +1655,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1698,7 +1698,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1712,7 +1712,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1756,7 +1756,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1770,7 +1770,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1813,7 +1813,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1827,7 +1827,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1870,7 +1870,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1884,7 +1884,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1925,7 +1925,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1939,7 +1939,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -1982,7 +1982,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -1996,7 +1996,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2039,7 +2039,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2053,7 +2053,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2096,7 +2096,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2110,7 +2110,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2153,7 +2153,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2167,7 +2167,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2210,7 +2210,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2224,7 +2224,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2267,7 +2267,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2281,7 +2281,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2324,7 +2324,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2338,7 +2338,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2381,7 +2381,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2395,7 +2395,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2438,7 +2438,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2452,7 +2452,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 7,
+   "age_days": 8,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2495,7 +2495,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2509,7 +2509,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2552,7 +2552,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2566,7 +2566,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2607,7 +2607,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2621,7 +2621,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2664,7 +2664,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2678,7 +2678,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2721,7 +2721,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2735,7 +2735,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2778,7 +2778,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2792,7 +2792,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2835,7 +2835,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2849,7 +2849,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2892,7 +2892,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2906,7 +2906,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -2949,7 +2949,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -2963,7 +2963,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3006,7 +3006,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3020,7 +3020,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3059,7 +3059,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3073,7 +3073,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3119,7 +3119,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3133,7 +3133,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3176,7 +3176,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3190,7 +3190,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3233,7 +3233,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3247,7 +3247,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3290,7 +3290,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3304,7 +3304,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3347,7 +3347,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3361,7 +3361,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3404,7 +3404,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3418,7 +3418,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3461,7 +3461,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3475,7 +3475,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3518,7 +3518,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3532,7 +3532,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3577,7 +3577,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3591,7 +3591,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3636,7 +3636,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3650,7 +3650,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3693,7 +3693,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3707,7 +3707,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 16,
+   "age_days": 17,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3750,7 +3750,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-27T20:53:49.599706+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3764,7 +3764,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3813,7 +3813,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3827,7 +3827,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3870,7 +3870,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3884,7 +3884,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3927,7 +3927,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3941,7 +3941,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -3984,7 +3984,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -3998,7 +3998,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4043,7 +4043,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4057,7 +4057,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4100,7 +4100,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4114,7 +4114,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4157,7 +4157,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4171,7 +4171,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4214,7 +4214,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4228,7 +4228,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4271,7 +4271,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4285,7 +4285,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4328,7 +4328,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4342,7 +4342,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4388,7 +4388,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4402,7 +4402,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4443,7 +4443,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4457,7 +4457,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4502,7 +4502,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4516,7 +4516,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4561,7 +4561,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4575,7 +4575,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4620,7 +4620,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4634,7 +4634,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "2027",
    "sponsorship": {
     "status": "unclear",
@@ -4677,7 +4677,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4691,7 +4691,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4734,7 +4734,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4748,7 +4748,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4789,7 +4789,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4803,7 +4803,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4846,7 +4846,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4860,7 +4860,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4903,7 +4903,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4917,7 +4917,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -4960,7 +4960,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -4974,7 +4974,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5017,7 +5017,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5031,7 +5031,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5074,7 +5074,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5088,7 +5088,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5131,7 +5131,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5145,7 +5145,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5188,7 +5188,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5202,7 +5202,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5245,7 +5245,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5259,7 +5259,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5304,7 +5304,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5318,7 +5318,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5359,7 +5359,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5373,7 +5373,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5416,7 +5416,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5430,7 +5430,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5473,7 +5473,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5487,7 +5487,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "2027",
    "sponsorship": {
     "status": "unclear",
@@ -5530,7 +5530,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5544,7 +5544,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5590,7 +5590,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5604,7 +5604,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5648,7 +5648,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5662,7 +5662,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5703,7 +5703,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5717,7 +5717,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5762,7 +5762,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5776,7 +5776,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5817,7 +5817,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5831,7 +5831,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5874,7 +5874,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5888,7 +5888,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5931,7 +5931,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -5945,7 +5945,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -5988,7 +5988,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6002,7 +6002,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6043,7 +6043,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6057,7 +6057,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6100,7 +6100,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6114,7 +6114,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6159,7 +6159,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6173,7 +6173,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6216,7 +6216,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6230,7 +6230,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6271,7 +6271,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6285,7 +6285,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6328,7 +6328,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6342,7 +6342,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6385,7 +6385,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6399,7 +6399,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6444,7 +6444,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6458,7 +6458,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6499,7 +6499,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6513,7 +6513,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6556,7 +6556,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6570,7 +6570,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6613,7 +6613,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6627,7 +6627,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6668,7 +6668,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6682,7 +6682,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6725,7 +6725,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6739,7 +6739,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6782,7 +6782,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6796,7 +6796,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6839,7 +6839,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6853,7 +6853,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6896,7 +6896,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6910,7 +6910,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -6953,7 +6953,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -6967,7 +6967,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7010,7 +7010,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7024,7 +7024,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 7,
+   "age_days": 8,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7067,7 +7067,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7081,7 +7081,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7124,7 +7124,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7138,7 +7138,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7179,7 +7179,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7193,7 +7193,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7234,7 +7234,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7248,7 +7248,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7293,7 +7293,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7307,7 +7307,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7350,7 +7350,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7364,7 +7364,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7407,7 +7407,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7421,7 +7421,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7464,7 +7464,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7478,7 +7478,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7521,7 +7521,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7535,7 +7535,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7578,7 +7578,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7592,7 +7592,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7635,7 +7635,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7649,7 +7649,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7692,7 +7692,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7706,7 +7706,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7751,7 +7751,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7765,7 +7765,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7808,7 +7808,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7822,7 +7822,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7865,7 +7865,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7879,7 +7879,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7922,7 +7922,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7936,7 +7936,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -7979,7 +7979,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -7993,7 +7993,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8036,7 +8036,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8050,7 +8050,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8093,7 +8093,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8107,7 +8107,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8148,7 +8148,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8162,7 +8162,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8205,7 +8205,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8219,7 +8219,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 14,
+   "age_days": 15,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8262,7 +8262,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8276,7 +8276,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 16,
+   "age_days": 17,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8319,7 +8319,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8333,7 +8333,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8374,7 +8374,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8388,7 +8388,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8431,7 +8431,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8445,7 +8445,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8488,7 +8488,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8502,7 +8502,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8545,7 +8545,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8559,7 +8559,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8602,7 +8602,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-25T21:23:33.768050+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8616,7 +8616,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8659,7 +8659,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-25T21:23:33.768050+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8673,7 +8673,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8716,7 +8716,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-25T21:23:33.768050+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8730,7 +8730,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8773,7 +8773,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-25T21:23:33.768050+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8787,7 +8787,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8832,7 +8832,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-26T21:09:57.092878+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8846,7 +8846,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8889,7 +8889,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8903,7 +8903,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -8946,7 +8946,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -8960,7 +8960,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9007,7 +9007,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9021,7 +9021,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9066,7 +9066,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9080,7 +9080,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "pm",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9123,7 +9123,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9137,7 +9137,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9180,7 +9180,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9194,7 +9194,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9237,7 +9237,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9251,7 +9251,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9294,7 +9294,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9308,7 +9308,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9357,7 +9357,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9371,7 +9371,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9414,7 +9414,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9428,7 +9428,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9471,7 +9471,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9485,7 +9485,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9528,7 +9528,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9542,7 +9542,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9585,7 +9585,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9599,7 +9599,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "pm",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9642,7 +9642,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
   },
   {
@@ -9656,7 +9656,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9701,8 +9701,65 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": true
+  },
+  {
+   "id": "sj-d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
+   "title": "Engineer 1 - Perception",
+   "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+   "location": "Houston, TX",
+   "posted": "2026-12-13T00:00:00+00:00",
+   "desc": "",
+   "company": "Persona AI",
+   "newgrad": true,
+   "simplify_sponsor": "Other",
+   "family": "swe",
+   "age_days": 1,
+   "grad_year": "unspecified",
+   "sponsorship": {
+    "status": "unclear",
+    "types": [],
+    "quote": null,
+    "caveat": null,
+    "reason": "Posting doesn't mention sponsorship."
+   },
+   "location_info": {
+    "us": true,
+    "states": [
+     "TX"
+    ],
+    "remote_us": false,
+    "regions": [
+     "TX"
+    ]
+   },
+   "company_h1b": null,
+   "flags": [
+    "Scored from title only (no description in source)"
+   ],
+   "source": "simplify:new-grad",
+   "score": 2.5,
+   "matches": [
+    "Python",
+    "AI research"
+   ],
+   "gaps": [
+    "Computer vision experience",
+    "Perception algorithms knowledge",
+    "Industry experience in AI/ML"
+   ],
+   "actions": [
+    "Enroll in a computer vision course or complete online CV projects to gain hands\u2011on experience",
+    "Study perception\u2011related algorithms (e.g., object detection, sensor fusion) and build demo implementations",
+    "Pursue an internship or project in an AI/ML or perception\u2011focused team to acquire relevant industry exposure"
+   ],
+   "score_method": "groq",
+   "resume_track": "profile",
+   "score_stale": false,
+   "first_seen": "2026-12-14T03:31:41.229515+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
+   "alerted": false
   },
   {
    "id": "sj-79abb93c-c539-4c40-bad2-ceb6b9fb4102",
@@ -9715,7 +9772,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9761,7 +9818,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -9775,7 +9832,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9818,7 +9875,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -9832,7 +9889,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 1,
+   "age_days": 2,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9875,7 +9932,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -9889,7 +9946,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9932,7 +9989,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -9946,7 +10003,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -9989,7 +10046,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10003,7 +10060,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10046,64 +10103,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
-   "alerted": false
-  },
-  {
-   "id": "sj-26ddf86f-5920-4ac5-bd66-96e5fc11194a",
-   "title": "Entry-level Software Engineer\u2013Developers",
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1",
-   "location": "El Segundo, CA",
-   "posted": "2026-12-11T00:00:00+00:00",
-   "desc": "",
-   "company": "Boeing",
-   "newgrad": true,
-   "simplify_sponsor": "Other",
-   "family": "swe",
-   "age_days": 2,
-   "grad_year": "unspecified",
-   "sponsorship": {
-    "status": "unclear",
-    "types": [],
-    "quote": null,
-    "caveat": null,
-    "reason": "Posting doesn't mention sponsorship."
-   },
-   "location_info": {
-    "us": true,
-    "states": [
-     "CA"
-    ],
-    "remote_us": false,
-    "regions": [
-     "CA"
-    ]
-   },
-   "company_h1b": null,
-   "flags": [
-    "Scored from title only (no description in source)"
-   ],
-   "source": "simplify:new-grad",
-   "score": 2.5,
-   "matches": [
-    "B.S. Computer Science with 3.8 GPA",
-    "Proficiency in Python, Java, APIs"
-   ],
-   "gaps": [
-    "No aerospace or defense domain experience",
-    "Limited large\u2011scale software development exposure",
-    "No proven experience with safety\u2011critical or real\u2011time systems"
-   ],
-   "actions": [
-    "Complete a relevant aerospace or defense project (e.g., UAV simulation, flight software)",
-    "Contribute to open\u2011source or campus projects that involve large codebases and team collaboration",
-    "Take coursework or certifications on safety\u2011critical, real\u2011time, or embedded systems development"
-   ],
-   "score_method": "groq",
-   "resume_track": "profile",
-   "score_stale": false,
-   "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10117,7 +10117,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10160,7 +10160,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10174,7 +10174,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10217,7 +10217,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10231,7 +10231,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10274,7 +10274,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10288,7 +10288,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10331,7 +10331,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10345,7 +10345,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10398,7 +10398,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10412,7 +10412,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10455,7 +10455,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10469,7 +10469,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 5,
+   "age_days": 6,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10512,7 +10512,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10526,7 +10526,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10569,7 +10569,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10583,7 +10583,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10626,7 +10626,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10640,7 +10640,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 7,
+   "age_days": 8,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10683,7 +10683,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10697,7 +10697,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10740,7 +10740,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10754,7 +10754,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10797,7 +10797,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10811,7 +10811,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10854,7 +10854,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10868,7 +10868,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10911,7 +10911,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10925,7 +10925,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -10968,7 +10968,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -10982,7 +10982,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11025,7 +11025,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11039,7 +11039,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11082,7 +11082,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11096,7 +11096,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11139,7 +11139,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11153,7 +11153,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11196,7 +11196,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11210,7 +11210,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 9,
+   "age_days": 10,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11253,7 +11253,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11267,7 +11267,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11310,7 +11310,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11324,7 +11324,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11367,7 +11367,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11381,7 +11381,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11424,7 +11424,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11438,7 +11438,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11481,7 +11481,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11495,7 +11495,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11536,7 +11536,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11550,7 +11550,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11593,7 +11593,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11607,7 +11607,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11650,7 +11650,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11664,7 +11664,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11707,7 +11707,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11721,7 +11721,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11764,7 +11764,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11778,7 +11778,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11821,7 +11821,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11835,7 +11835,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11878,7 +11878,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11892,7 +11892,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 11,
+   "age_days": 12,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11935,7 +11935,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -11949,7 +11949,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -11992,7 +11992,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12006,7 +12006,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12049,7 +12049,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12063,7 +12063,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12106,7 +12106,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12120,7 +12120,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12163,7 +12163,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12177,7 +12177,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12220,7 +12220,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12234,7 +12234,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12277,7 +12277,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12291,7 +12291,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12334,7 +12334,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12348,7 +12348,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12391,7 +12391,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12405,7 +12405,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12448,7 +12448,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12462,7 +12462,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 17,
+   "age_days": 18,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12505,7 +12505,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12519,7 +12519,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12562,7 +12562,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12576,7 +12576,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12619,7 +12619,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-24T22:07:25.734487+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12633,7 +12633,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12676,7 +12676,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12690,7 +12690,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12735,7 +12735,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-25T21:23:33.768050+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12749,7 +12749,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 18,
+   "age_days": 19,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12792,7 +12792,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-25T21:23:33.768050+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12806,7 +12806,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12849,7 +12849,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12863,7 +12863,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 20,
+   "age_days": 21,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12906,7 +12906,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12914,11 +12914,11 @@
    "title": "GTM Strategy and Operations Associate Analyst",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698",
    "location": "Indiana - Indianapolis",
-   "posted": "2026-11-18T04:06:24.461791+00:00",
+   "posted": "2026-11-18T03:31:41.229515+00:00",
    "desc": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Finance Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn\u2019t a buzzword \u2014 it\u2019s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You\u2019re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. What You'll Be Doing & Why It Matters Salesforce is seeking an Analyst to support our internal Quote to Cash operations, including business processes, systems, and compliance for quoting, delivery of service, billing, and accurate, complete invoicing. This person will support project execution, help document as-is and to-be processes, and assist with tracking progress and providing status updates. Core Responsibilities & Scope Support the Quote to Cash Operations team on internal projects by creating and maintaining project plans and trackers, status updates, issue logs, and risk tracking Develop working knowledge of Salesforce internal Quote to Cash systems and processes, and help document and maintain a repository of business rules, process flows, and the framework for operational processes and policies Support the training specialist in creating and maintaining training collateral related to policy and process changes Gather and document requirements for automation opportunities across QTC processes (manual, repetitive, or error-prone work), and assist in building automations and macros/VBA using AI tools (e.g., Claude, Gemini, ChatGPT), Python, Regrello, and Slack bots, partnering across Sales Operations, Entitlements, Revenue Accounting, DET, and Finance Minimum Requirements 1+ years of experience related to CPQ (Configure, Price, Quote) and Order Management Systems 1+ years of project coordination or project support experience Familiarity with Salesforce products and basic understanding of Salesforce data models, including Apttus CPQ objects (Quotes, Line Items, Orders) and standard QTC objects (Opportunities, Pricebooks) Advanced Excel proficiency, strong written and verbal communication skills, and strong attention to detail, with the ability to manage multiple deadline-driven workstreams in a fast-paced environment Preferred Qualifications Working knowledge of SOQL Familiarity with Lucid Chart or other process documentation software (e.g., Visio, Promapp) Interest in or exposure to building automations using Python, AI tools (Claude, Gemini, ChatGPT), Regrello, and Slack bots Ability to identify data anomalies and proactively flag them to dir",
    "company": "Salesforce",
    "family": "ops",
-   "age_days": 25,
+   "age_days": 26,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12959,7 +12959,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-13T04:06:24.461791+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -12971,7 +12971,7 @@
    "desc": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company \u2013 we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities. The Role As a Talent Operations Associate, you will be a key contributor to the Talent Operations team, gaining global cross-functional exposure across all areas of Talent Attraction. In this role, you will champion the candidate experience and streamline recruitment workflows for both applicants and hiring managers. If you are highly organized, detail-oriented, and excited to build a career in recruiting operations within a high-growth SaaS environment, we want to hear from you. #LI-Remote #LI-Associate Veeva\u2019s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world. Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva.com.",
    "company": "Veeva",
    "family": "ops",
-   "age_days": 32,
+   "age_days": 33,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -12992,7 +12992,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 32 days ago"
+    "Posted 33 days ago"
    ],
    "source": "lever:veeva",
    "score": 2.5,
@@ -13014,7 +13014,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13026,7 +13026,7 @@
    "desc": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Flexdrive is a subsidiary of Lyft that works together with Lyft teams to realize our shared mission.&nbsp; At Flexdrive, we're at the forefront of revolutionizing transportation by building the operational backbone for autonomous vehicle (AV) fleets. As a leader in fleet management, we're leveraging our expertise to enter the AV space, forming strategic partnerships with cutting-edge technology providers. We're looking for dedicated team members to help us pioneer this new chapter, starting with our first AV depot in Nashville, Tennessee. Reporting to the Depot Operations Lead , Flexdrive is seeking detail-oriented and technically capable Depot Operations Associates to ensure our autonomous vehicle fleet maintains optimal readiness for 24/7 operations. This hands-on role combines critical vehicle preparation, maintenance support, and calibration responsibilities that directly impact fleet availability and safety. You will be responsible for the complete vehicle lifecycle from pre-deployment checks through end-of-day diagnostics, including specialized calibration procedures that enable autonomous operation. This position offers a unique opportunity to work with cutting-edge autonomous vehicle technology while developing expertise in AV operations, safety protocols, and technical procedures. If you're passionate about being part of the future of transportation and thrive in a fast-paced, detail-oriented environment, we encourage you to apply. Work Schedule &amp; Shift Availability This role supports 24/7 AV depot operations and requires availability to work afternoon shift, with hours scheduled between 6:30 AM - 3:00 PM. Specific shift times and schedules will be determined based on operational needs and business requirements.&nbsp; Schedules may include weekends and holidays based on depot operational requirements. Responsibilities: Vehicle Readiness &amp; Preparation: Daily Fleet Management: Review and assess available AVs each shift, executing pre-deployment safety checks and end-of-day diagnostics to ensure all vehicles meet operational readiness standards per partner requirements. Vehicle State Transitions: Progress vehicles through operational states by completing all required checklists, sensor inspections, and verification processes in the fleet management system. Quality Assurance: Perform comprehensive vehicle inspections following partner knowledge base standards, annotating issues and ensuring adherence to Critical to Quality processes. Task Execution: Manage daily tasks via digital task management system, ensuring efficient workflow and timely completion of all vehicle preparation activities. Charging, Cleaning &amp; Fleet Servicing: Vehicle Cleanliness Standards: Maintain interior and exterior cleanliness meeting partner brand standards, ensuring all components (body p",
    "company": "Lyft",
    "family": "ops",
-   "age_days": 43,
+   "age_days": 44,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13047,7 +13047,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "source": "greenhouse:lyft",
    "score": 2.5,
@@ -13069,7 +13069,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13081,7 +13081,7 @@
    "desc": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Flexdrive is a subsidiary of Lyft that works together with Lyft teams to realize our shared mission.&nbsp; At Flexdrive, we're at the forefront of revolutionizing transportation by building the operational backbone for autonomous vehicle (AV) fleets. As a leader in fleet management, we're leveraging our expertise to enter the AV space, forming strategic partnerships with cutting-edge technology providers. We're looking for dedicated team members to help us pioneer this new chapter, starting with our first AV depot in Nashville, Tennessee. Reporting to the Depot Operations Lead , Flexdrive is seeking detail-oriented and technically capable Depot Operations Associates to ensure our autonomous vehicle fleet maintains optimal readiness for 24/7 operations. This hands-on role combines critical vehicle preparation, maintenance support, and calibration responsibilities that directly impact fleet availability and safety. You will be responsible for the complete vehicle lifecycle from pre-deployment checks through end-of-day diagnostics, including specialized calibration procedures that enable autonomous operation. This position offers a unique opportunity to work with cutting-edge autonomous vehicle technology while developing expertise in AV operations, safety protocols, and technical procedures. If you're passionate about being part of the future of transportation and thrive in a fast-paced, detail-oriented environment, we encourage you to apply. Work Schedule &amp; Shift Availability This role supports 24/7 AV depot operations and requires availability to work afternoon shift, with hours scheduled between 09:30 PM - 7:00 AM. Specific shift times and schedules will be determined based on operational needs and business requirements.&nbsp; Schedules may include weekends and holidays based on depot operational requirements. Responsibilities: Vehicle Readiness &amp; Preparation: Daily Fleet Management: Review and assess available AVs each shift, executing pre-deployment safety checks and end-of-day diagnostics to ensure all vehicles meet operational readiness standards per partner requirements. Vehicle State Transitions: Progress vehicles through operational states by completing all required checklists, sensor inspections, and verification processes in the fleet management system. Quality Assurance: Perform comprehensive vehicle inspections following partner knowledge base standards, annotating issues and ensuring adherence to Critical to Quality processes. Task Execution: Manage daily tasks via digital task management system, ensuring efficient workflow and timely completion of all vehicle preparation activities. Charging, Cleaning &amp; Fleet Servicing: Vehicle Cleanliness Standards: Maintain interior and exterior cleanliness meeting partner brand standards, ensuring all components (body ",
    "company": "Lyft",
    "family": "ops",
-   "age_days": 43,
+   "age_days": 44,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13102,7 +13102,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "source": "greenhouse:lyft",
    "score": 2.5,
@@ -13124,7 +13124,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13136,7 +13136,7 @@
    "desc": "A World-Changing Company Palantir builds the world\u2019s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role Warp Speed Warp Speed builds on years of excellence in manufacturing to resurrect & revitalize the American Industrial Base. FDSEs on Warp Speed work directly with customers from the factory floor to the board room to understand their greatest problems and design and implement solutions using data. As Forward Deployed Software Engineers (FDSEs) you\u2019ll apply your problem solving ability, creativity, and technical skills to help organizations use their data to drive a real impact in the world. You\u2019ll have the opportunity to gain rare insight into and contribute to some of the most important industries and institutions globally! The Original Forward Deployed Software Engineer At Palantir, the Forward Deployed Software Engineer (FDSE) role isn\u2019t just a job title: it\u2019s the blueprint. We pioneered this unique position, embedding talented engineers directly with our customers to tackle their most pressing challenges head-on. As an FDSE, you\u2019ll be at the intersection of world-changing problems and impactful technology, shaping solutions where they matter most. FDSEs work side by side with our customers, rapidly understanding their toughest issues; architecting and building solutions that leverage business-critical data and the latest advancements in AI to solve them. Whether it\u2019s \u201cHow do we predict and mitigate wildfire risks to optimize power grids?\u201d or \u201cHow can we analyze and adapt a global food supply chain to deliver life-saving aid on time?\u201d, you\u2019ll use your technical expertise, creativity, and problem-solving skills to drive real-world impact. You\u2019ll have the rare opportunity to gain deep insight into and directly influence some of the world\u2019s most critical industries and institutions. By building on Palantir\u2019s powerful platforms leveraging integrated cutting-edge AI, you\u2019ll help organizations unlock the full potential of their data to make smarter, faster decisions. Core Responsibilities As an FDSE, you\u2019ll experience the autonomy of a startup, with the resources, mentorship, and stability of an established tech company. Your contributions will have a direct impact on our customers\u2019 missions and the real world. You\u2019ll work in small, agile teams and own the end-to-end execution and implementation of high-stakes projects, including: \u2022 Collaborating with fellow engineers on architecture and design decisions \u2022 Wrangling massive-scale data and using AI to accelerate and enhance critical operations \u2022 Developing custom applications tailored to customer needs \u2022 Engaging directly with customer stakeholders, from technical teams to executives \u2022 Shaping team strategy and driving projects from ideation to deployment, increasing your pain threshold to delive",
    "company": "Palantir",
    "family": "swe",
-   "age_days": 51,
+   "age_days": 52,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13157,7 +13157,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 51 days ago"
+    "Posted 52 days ago"
    ],
    "source": "lever:palantir",
    "score": 2.5,
@@ -13179,7 +13179,64 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-14T17:48:34.929092+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
+   "alerted": false
+  },
+  {
+   "id": "sj-6b5b9c2e-6820-4b5d-a94c-fa263001d792",
+   "title": "TFS Asset Analyst Associate",
+   "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/TFS-Asset-Analyst-Assc_R20814",
+   "location": "Tulsa, OK",
+   "posted": "2026-12-13T00:00:00+00:00",
+   "desc": "",
+   "company": "American Electric Power",
+   "newgrad": true,
+   "simplify_sponsor": "Other",
+   "family": "ops",
+   "age_days": 1,
+   "grad_year": "unspecified",
+   "sponsorship": {
+    "status": "unclear",
+    "types": [],
+    "quote": null,
+    "caveat": null,
+    "reason": "Posting doesn't mention sponsorship."
+   },
+   "location_info": {
+    "us": true,
+    "states": [
+     "OK"
+    ],
+    "remote_us": false,
+    "regions": [
+     "Other US"
+    ]
+   },
+   "company_h1b": null,
+   "flags": [
+    "Scored from title only (no description in source)"
+   ],
+   "source": "simplify:new-grad",
+   "score": 2.0,
+   "matches": [
+    "Python data analysis",
+    "SQL experience"
+   ],
+   "gaps": [
+    "Energy sector knowledge",
+    "Asset management experience",
+    "Financial analysis skills"
+   ],
+   "actions": [
+    "Complete an online course on energy markets and utilities",
+    "Secure an internship or project in asset management or operations",
+    "Take a finance fundamentals or financial modeling course"
+   ],
+   "score_method": "groq",
+   "resume_track": "profile",
+   "score_stale": false,
+   "first_seen": "2026-12-14T03:31:41.229515+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13193,7 +13250,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13236,7 +13293,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13250,7 +13307,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13293,7 +13350,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-12T05:30:29.611958+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13307,7 +13364,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13350,7 +13407,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13364,7 +13421,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13407,7 +13464,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13421,7 +13478,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13464,7 +13521,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13478,7 +13535,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13521,7 +13578,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-04T20:31:26.521291+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13535,7 +13592,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13578,7 +13635,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13592,7 +13649,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13635,7 +13692,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13649,7 +13706,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13692,7 +13749,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13706,7 +13763,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 13,
+   "age_days": 14,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13747,7 +13804,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13761,7 +13818,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13805,7 +13862,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-23T23:36:59.188964+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13819,7 +13876,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13862,7 +13919,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13876,7 +13933,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13919,7 +13976,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13933,7 +13990,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 19,
+   "age_days": 20,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -13977,7 +14034,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-28T19:44:44.528666+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -13989,7 +14046,7 @@
    "desc": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company \u2013 we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities. The Role As a Talent Operations Associate, you will be a key contributor to the Talent Operations team, gaining global cross-functional exposure across all areas of Talent Attraction. In this role, you will champion the candidate experience and streamline recruitment workflows for both applicants and hiring managers. If you are highly organized, detail-oriented, and excited to build a career in recruiting operations within a high-growth SaaS environment, we want to hear from you. #LI-Remote #LI-Associate Veeva\u2019s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world. Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva.com.",
    "company": "Veeva",
    "family": "ops",
-   "age_days": 32,
+   "age_days": 33,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14010,7 +14067,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 32 days ago"
+    "Posted 33 days ago"
    ],
    "source": "lever:veeva",
    "score": 2.0,
@@ -14032,7 +14089,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14044,7 +14101,7 @@
    "desc": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Flexdrive is a subsidiary of Lyft that works together with Lyft teams to realize our shared mission.&nbsp; At Flexdrive, we're at the forefront of revolutionizing transportation by building the operational backbone for autonomous vehicle (AV) fleets. As a leader in fleet management, we're leveraging our expertise to enter the AV space, forming strategic partnerships with cutting-edge technology providers. We're looking for dedicated team members to help us pioneer this new chapter, starting with our first AV depot in Nashville, Tennessee. Reporting to the Depot Operations Lead , Flexdrive is seeking detail-oriented and technically capable Depot Operations Associates to ensure our autonomous vehicle fleet maintains optimal readiness for 24/7 operations. This hands-on role combines critical vehicle preparation, maintenance support, and calibration responsibilities that directly impact fleet availability and safety. You will be responsible for the complete vehicle lifecycle from pre-deployment checks through end-of-day diagnostics, including specialized calibration procedures that enable autonomous operation. This position offers a unique opportunity to work with cutting-edge autonomous vehicle technology while developing expertise in AV operations, safety protocols, and technical procedures. If you're passionate about being part of the future of transportation and thrive in a fast-paced, detail-oriented environment, we encourage you to apply. Work Schedule &amp; Shift Availability This role supports 24/7 AV depot operations and requires availability to work either a day, afternoon, or overnight shift with hours scheduled between 6:00 AM- 3:30 PM, 12:00 PM - 11:00 PM, or 9:30 PM- 7:30 AM. Specific shift times and schedules will be determined based on operational needs and business requirements.&nbsp; Schedules may include weekends and holidays based on depot operational requirements. Responsibilities: Vehicle Readiness &amp; Preparation: Daily Fleet Management: Review and assess available AVs each shift, executing pre-deployment safety checks and end-of-day diagnostics to ensure all vehicles meet operational readiness standards per partner requirements. Vehicle State Transitions: Progress vehicles through operational states by completing all required checklists, sensor inspections, and verification processes in the fleet management system. Quality Assurance: Perform comprehensive vehicle inspections following partner knowledge base standards, annotating issues and ensuring adherence to Critical to Quality processes. Task Execution: Manage daily tasks via digital task management system, ensuring efficient workflow and timely completion of all vehicle preparation activities. Charging, Cleaning &amp; Fleet Servicing: Vehicle Cleanliness Standards: Maintain interior and exterior cleanlin",
    "company": "Lyft",
    "family": "ops",
-   "age_days": 43,
+   "age_days": 44,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14065,7 +14122,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "source": "greenhouse:lyft",
    "score": 2.0,
@@ -14087,7 +14144,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14099,7 +14156,7 @@
    "desc": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Flexdrive is a subsidiary of Lyft that works together with Lyft teams to realize our shared mission.&nbsp; At Flexdrive, we're at the forefront of revolutionizing transportation by building the operational backbone for autonomous vehicle (AV) fleets. As a leader in fleet management, we're leveraging our expertise to enter the AV space, forming strategic partnerships with cutting-edge technology providers. We're looking for dedicated team members to help us pioneer this new chapter, starting with our first AV depot in Nashville, Tennessee. Reporting to the Depot Operations Lead , Flexdrive is seeking detail-oriented and technically capable Depot Operations Associates to ensure our autonomous vehicle fleet maintains optimal readiness for 24/7 operations. This hands-on role combines critical vehicle preparation, maintenance support, and calibration responsibilities that directly impact fleet availability and safety. You will be responsible for the complete vehicle lifecycle from pre-deployment checks through end-of-day diagnostics, including specialized calibration procedures that enable autonomous operation. This position offers a unique opportunity to work with cutting-edge autonomous vehicle technology while developing expertise in AV operations, safety protocols, and technical procedures. If you're passionate about being part of the future of transportation and thrive in a fast-paced, detail-oriented environment, we encourage you to apply. Work Schedule &amp; Shift Availability This role supports 24/7 AV depot operations and requires availability to work afternoon shift, with hours scheduled between 12:00 PM - 11:00 PM. Specific shift times and schedules will be determined based on operational needs and business requirements.&nbsp; Schedules may include weekends and holidays based on depot operational requirements. Responsibilities: Vehicle Readiness &amp; Preparation: Daily Fleet Management: Review and assess available AVs each shift, executing pre-deployment safety checks and end-of-day diagnostics to ensure all vehicles meet operational readiness standards per partner requirements. Vehicle State Transitions: Progress vehicles through operational states by completing all required checklists, sensor inspections, and verification processes in the fleet management system. Quality Assurance: Perform comprehensive vehicle inspections following partner knowledge base standards, annotating issues and ensuring adherence to Critical to Quality processes. Task Execution: Manage daily tasks via digital task management system, ensuring efficient workflow and timely completion of all vehicle preparation activities. Charging, Cleaning &amp; Fleet Servicing: Vehicle Cleanliness Standards: Maintain interior and exterior cleanliness meeting partner brand standards, ensuring all components (body",
    "company": "Lyft",
    "family": "ops",
-   "age_days": 43,
+   "age_days": 44,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14120,7 +14177,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "source": "greenhouse:lyft",
    "score": 2.0,
@@ -14142,7 +14199,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14154,7 +14211,7 @@
    "desc": "CSQ427R339 Associate Forward Deployed Engineer (FDE)&nbsp; Hub Cities: NYC |&nbsp; Mountain View | up to 20% travel to customer sites + Hybrid office expectation As an Associate Forward Deployed Engineer (FDE) at Databricks, you'll be in a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. You'll work directly with enterprise customers to build and productionize Data &amp; AI solutions on the Databricks platform. This early-career role is ideal for a strong Software Engineer looking to grow into a Forward Deployed Engineer. You will embed with customer teams, ship production-grade systems, and learn the Databricks platform deeply alongside Senior FDEs and our Engineering organization. The impact you will have: Production Solution Delivery: Deliver production-grade systems and reference architectures, contributing reusable frameworks, tools, and best practices along the way. Transformational Impact: Support strategic customers through transformational data &amp; AI projects, from prototype through production deployment. Own the Architecture: Contribute to architecture and design decisions for secure, scalable, full-stack solutions on the Databricks platform. Embed with customer teams to understand their technical and business challenges and help deliver measurable impact. Collaborate closely with senior FDEs, Databricks engineering, and customer support to unblock customers and feed learnings back into the product. Manage technical scope and timelines for your workstreams, growing toward end-to-end delivery ownership. Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs. What we look for: 2+ years of experience in a Software Engineering, Forward Deployed Engineering, or AI Engineering role&nbsp; Bachelor\u2019s degree in Computer Science, Data Science, Information Systems, Engineering Strong full-stack software engineering skills proficiency in Python and JavaScript/TypeScript, and comfort working across back-end services, APIs, and modern front-end frameworks. Solid Computer Science fundamentals: data structures, algorithms, testing, and version control. Experience with at least one major cloud platform (AWS, Azure, or GCP), or a strong desire to develop cloud expertise quickly. Familiarity with CI/CD, and an interest in production data architectures and MLOps, ML/AI models and AI APIs. Excellent communication skills and a genuine interest in customer-facing engineering work. Build skills in technical areas, and demonstrate curiosity, adaptability, and eagerness to explore new technologies which support the deployment and integration of Databricks-based solutions to complete customer projects. Experience with Apache Spark or distributed data processing is a plus. We'll help you build platform depth on the job. Databricks Certification is a plus, and can be obtained after",
    "company": "Databricks",
    "family": "swe",
-   "age_days": 50,
+   "age_days": 51,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14175,7 +14232,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 50 days ago"
+    "Posted 51 days ago"
    ],
    "source": "greenhouse:databricks",
    "score": 2.0,
@@ -14197,7 +14254,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-06T20:05:56.434621+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14209,7 +14266,7 @@
    "desc": "A World-Changing Company Palantir builds the world\u2019s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role We are a software engineering team applying open-source data technologies to some of the world's hardest and most important problems. We build the data processing infrastructure that underpins Palantir Foundry, supporting applications that help hospitals care for more patients, help clinical teams coordinate timely diagnoses, and keep essential supplies moving through global disruption. You will work deep inside the systems that make this possible: how computations are represented, how query plans are optimized, how operators execute, and how data is read and written efficiently. We build on and extend Apache Spark, Apache DataFusion, and Apache Iceberg, bringing advances in open-source engines and table formats into the demanding environments our customers operate in. Our work serves many products and workloads across Foundry, including no-code pipelines, interactive analysis, and the processing that keeps the Ontology up to date. Working alongside experienced engineers, you will take on real problems in our production systems. That could mean writing a new planning rule, adding a capability to a native execution engine, or making large tables faster to scan. You will see your work through design, code review, testing, and release. Correctness, compatibility, and predictable performance are central to everything we build, and you will learn how to deliver all three. Join us if you want to learn how modern data systems work from the inside and apply that knowledge to consequential problems. Salary The salary range for this position is estimated to be $145,000 - $155,000/year. Total compensation for this position may also include Restricted Stock units, sign-on bonus and other potential future incentives. Further note that total compensation for this position will be determined by each individual's relevant qualifications, work experience, skills, and other factors. This estimate excludes the value of any potential sign-on bonus; the value of any benefits offered; and the potential future value of any long-term incentives. Our benefits aim to promote health and wellbeing across all areas of Palantirians\u2019 lives. We work to continuously improve our offerings and listen to our community as we design and update them. The list below details our available benefits and some of the perks that can be enjoyed as an employee of Palantir Technologies. Benefits \u2022 Employees (and their eligible dependents) can enroll in medical, dental, and vision insurance as well as voluntary life insurance \u2022 Employees are automatically covered by Palantir\u2019s basic life, AD&D and disability insurance \u2022 Commuter benefits \u2022 Relocation assistance \u2022 Take what you need paid time ",
    "company": "Palantir",
    "family": "swe",
-   "age_days": 54,
+   "age_days": 55,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14230,7 +14287,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "source": "lever:palantir",
    "score": 2.0,
@@ -14252,7 +14309,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14266,7 +14323,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 2,
+   "age_days": 3,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14309,7 +14366,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14323,7 +14380,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 3,
+   "age_days": 4,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14366,7 +14423,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-11T05:34:20.000318+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14380,7 +14437,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 4,
+   "age_days": 5,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14423,7 +14480,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-10T02:40:49.175527+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14437,7 +14494,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14480,7 +14537,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T23:19:36.260686+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14494,7 +14551,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 10,
+   "age_days": 11,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14537,7 +14594,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-03T14:46:48.987736+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14551,7 +14608,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "ops",
-   "age_days": 12,
+   "age_days": 13,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14595,7 +14652,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-01T01:30:06.565975+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14607,7 +14664,7 @@
    "desc": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you\u2019ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome. The median Ramp customer saves 7.5% and grows revenue 16% in their first year \u2013 far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same. If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it. ABOUT THE ROLE Ramp is building a more intelligent, scalable go-to-market engine. As an Associate on the GTM Operations team, you\u2019ll combine analytical rigor with hands-on process design, systems thinking, and AI-enabled automation to help our GTM teams execute more effectively. You\u2019ll work directly with GTM leaders and cross-functional partners to identify performance gaps, turn insights into operating improvements, and build repeatable workflows that scale. This is a high-velocity individual contributor role with broad ownership: you\u2019ll define problems, build solutions, and measure their impact. Your primary focus will be defined by the team you support, with shared standards and close partnership across Strategic Finance, Growth Marketing, Sales, Customer Success, GTM Systems, and Data. WHAT YOU'LL DO - Lead cross-functional projects beyond these core operating areas, taking ambiguous problems through implementation, stakeholder adoption, and impact measurement. - Diagnose pipeline, conversion, and rep-execution gaps; partner with leaders to prioritize interventions and measure their impact. - Partner with GTM leaders to improve segmentation, account books, and territory design, aligning coverage with customer needs and team capacity. - Strengthen attribution definitions, logic, and data quality so leaders can reliably connect GTM activities to outcomes. - Partner with Product and Growth to enhance sales tools that improve rep efficiency and coverage. WHAT YOU NEED - 2-4 years of relevant experience in GTM Strategy and Operations, Management Consulting, Investment Banking, or similar analytical role, preferably in a high-growth technology environment - Demonstrated ability to turn insights into scalable processes, systems, and automation, owning execution from design through rollout and delivering measurable gains in adoption, productivity, and GTM performance. - Exceptional verbal and written communication skills; ability to explain analytical findings, recommend a course of action, and align stakeholders. - The ability to ",
    "company": "Ramp",
    "family": "ops",
-   "age_days": 22,
+   "age_days": 23,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14648,7 +14705,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-21T18:53:42.893095+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14660,7 +14717,7 @@
    "desc": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset \u2014 who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. We are hiring a Software Engineer for our Trust & Platform Security team. This team is building the next generation of cyber security monitoring for Snowflake customers where discovery, detection and remediation occurs in the same system. In the agentic era, threats and vulnerabilities occur at machine speed and scale and we are building a platform to detect and respond to these threats in real time. This team is also responsible for building the next generation of network and data enforcement engines: context aware ingress, data exfiltration protection and unified data movement policies for Snowflake's cloud security infrastructure. You will work at the intersection of security policy and system enforcement, building features that help keep perimeter controls robust, scalable, and integrated with context-aware access frameworks. AS A SOFTWARE ENGINEER, TRUST & PLATFORM SECURITY AT SNOWFLAKE, YOU WILL: - Build and ship components to detect security vulnerabilities and threats, shadow AI and other agentic threats. - Develop data loss and ransomware detection mechanisms and ensure signals yield low false positive rates. - Write and contribute to design documents for product features, with attention to reliability, latency, and auditability - Work with senior engineers and Product Management to turn requirements into well-scoped tasks and deliver them independently - Write well-tested, secure code and take part in code reviews - Own features through implementation, testing, and production rollout with guidance from senior teammates OUR IDEAL SOFTWARE ENGINEER, TRUST & PLATFORM SECURITY WILL HAVE: - 2+ years of professional software engineering experience - Working knowledge of network security fundamentals (TLS/SSL, HTTP/S, DNS), Zero Trust principles, or Data Loss Prevention (DLP) concepts - Solid coding skills in SQL, Java, Python and exposure to building distributed or backend systems and willingness for full stack exposure - Familiarity with cloud platforms such as AWS, GCP, or Azure, and their security or networking controls - Eagerness to learn, take feedback, and grow ownership over larger parts of the system - Clear communication and comfort collaborating with cross-functional partners - BS/MS in Computer Science, Engineering, or equivalent experien",
    "company": "Snowflake",
    "family": "swe",
-   "age_days": 43,
+   "age_days": 44,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14681,7 +14738,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "source": "ashby:snowflake",
    "score": 1.5,
@@ -14703,7 +14760,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-11-12T03:25:18.163608+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14715,7 +14772,7 @@
    "desc": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you\u2019ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome. The median Ramp customer saves 7.5% and grows revenue 16% in their first year \u2013 far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same. If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it. ABOUT THE ROLE We are looking for an Associate, Deal Operations to help drive Ramp\u2019s next phase of growth! Reporting to the Senior Manager, Deal Desk, you\u2019ll be a key partner in taking our Sales organization to the next level, responsible for quoting, pricing structure, and contracting for our Sales team. You'll be an integral part of the Deal Operations team with a focus on offering guidance to drive deal execution while complying with company policies and procedures and ensuring consistency to manage risk. You\u2019ll work directly with our Sales, Legal, Accounting, and cross-functional leadership to better streamline efficient workflows and enhance sales productivity. WHAT YOU'LL DO - Quote & contract approvals \u2014 review and approve quotes and contract workflows within policy; escalate exceptions with clear context - Feature & subscription activation \u2014 enable product tiers, configure accounts, and manage trial extensions, and coordinate billing - Policy & process guidance \u2014 be the first line of support for AEs with questions about deal structure, approval requirements, and process - Playbook development \u2014 document what you learn; help build the SOPs and escalation guides that make this function scalable - Drive consistency across deal processes by helping to optimize, streamline, and automate quote-to-cash processes - Serves as a subject matter expert on deal constructs, operational procedures, approval policies, and controls WHAT YOU NEED - 3-5 years in a Deal Desk environment, preferably in a high growth SaaS company. - Experience with Salesforce, CPQ, and other sales-related systems, including pricing and data enrichment tools. - Exceptional communication skills, written and verbal. - Excellent project management instincts, with an ability to manage multiple projects at one time. - You have a \u201cget things done\u201d mentality; you can dissect problems, identify solutions, and drive these solutions to completion with a high degree of autonomy. BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL) - Flexible PTO - Centralized hom",
    "company": "Ramp",
    "family": "ops",
-   "age_days": 58,
+   "age_days": 59,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14736,7 +14793,7 @@
    },
    "company_h1b": "yes",
    "flags": [
-    "Posted 58 days ago"
+    "Posted 59 days ago"
    ],
    "source": "ashby:ramp",
    "score": 1.5,
@@ -14758,7 +14815,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-02T10:27:04.766806+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14772,7 +14829,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 6,
+   "age_days": 7,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14815,7 +14872,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-08T01:36:42.603932+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   },
   {
@@ -14829,7 +14886,7 @@
    "newgrad": true,
    "simplify_sponsor": "Other",
    "family": "swe",
-   "age_days": 8,
+   "age_days": 9,
    "grad_year": "unspecified",
    "sponsorship": {
     "status": "unclear",
@@ -14872,7 +14929,7 @@
    "resume_track": "profile",
    "score_stale": false,
    "first_seen": "2026-12-05T20:06:04.401284+00:00",
-   "last_seen": "2026-12-13T04:06:24.461791+00:00",
+   "last_seen": "2026-12-14T03:31:41.229515+00:00",
    "alerted": false
   }
  ]
